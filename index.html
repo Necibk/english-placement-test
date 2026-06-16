@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Placement Test</title>
+    <link rel="icon" type="image/jpg" href="Assets/icono.jpg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+        <div class="logo-container">
+            <img src="Assets/logo.jpg" alt="Logo" id="logo">
+        </div>
+
+        <h1>English Placement Test</h1>
+        <p>Assess your English level from A1 to C2</p>
+
+    </header>
+
+    <section id="start-screen">
+
+        <div class="welcome-card">
+
+            <h2>Welcome!</h2>
+
+            <p>
+                This placement test will evaluate your grammar,
+                vocabulary, reading and listening skills.
+            </p>
+
+            <div class="student-info">
+
+                <label for="studentName">Full Name</label>
+                <input type="text" id="studentName" placeholder="Enter your name">
+
+                <label for="studentEmail">Email</label>
+                <input type="email" id="studentEmail" placeholder="Enter your email">
+
+            </div>
+
+            <button id="startBtn">
+                Start Test
+            </button>
+
+        </div>
+
+    </section>
+
+    <main id="test-container">
+
+        <!-- TOP BAR -->
+        <section class="top-bar">
+
+            <div class="timer">
+                ⏰ Time Remaining:
+                <span id="time">40:00</span>
+            </div>
+
+            <div class="progress-section">
+
+                <p>Progress</p>
+
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section-header">
+
+            <h2 id="section-title">
+                Grammar
+            </h2>
+
+        </section>
+
+        <section class="image-area">
+
+            <img
+                src="Assets/pregunta.gif"
+                alt="Question Illustration"
+                id="question-image"
+            >
+
+        </section>
+
+        <section class="reading-area" id="reading-area">
+
+            <div class="reading-box">
+
+                <h3>Reading Text</h3>
+
+                <p>
+                    Reading passages will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="audio-area" id="audio-area">
+
+            <h3>Listening Activity</h3>
+
+            <audio controls>
+                <source src="Assets/Audio.mp3" type="audio/mp3">
+                Your browser does not support audio.
+            </audio>
+
+        </section>
+
+        <section id="questions-container">
+
+        </section>
+
+        <section class="navigation-buttons">
+
+            <button id="previousBtn">
+                Previous
+            </button>
+
+            <button id="nextBtn">
+                Next
+            </button>
+
+        </section>
+
+    </main>
+
+    <section id="results-screen">
+
+        <div class="results-card">
+
+            <h2>Test Results</h2>
+
+            <div class="score-box">
+
+                <h3>Your Score</h3>
+
+                <p id="final-score">
+                    0 / 30
+                </p>
+
+            </div>
+
+            <div class="level-box">
+
+                <h3>Estimated Level</h3>
+
+                <p id="english-level">
+                    B1
+                </p>
+
+            </div>
+
+            <div class="feedback-box">
+
+                <h3>Feedback</h3>
+
+                <p id="feedback">
+                    Your feedback will appear here.
+                </p>
+
+            </div>
+
+            <button id="restartBtn">
+                Take Test Again
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="question.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
